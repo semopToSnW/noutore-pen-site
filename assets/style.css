@@ -1,0 +1,246 @@
+/* のうトレぺん — public site
+ * 톤: 빙하블루(#B8DCE8) + 와시 아이보리(#FAF7F2) + 사쿠라핑크(#FFD7E1)
+ * 폰트: M PLUS Rounded 1c (Google Fonts) — 일본 감성 둥글둥글
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700&display=swap');
+
+:root {
+  --primary: #B8DCE8;
+  --primary-dark: #5C8AA0;
+  --secondary: #FFD7E1;
+  --accent: #E8B86D;
+  --bg: #FAF7F2;
+  --surface: #FFFFFF;
+  --text: #2C3E50;
+  --text-soft: #5D6D7E;
+  --border: #E8DFD3;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'M PLUS Rounded 1c', 'Hiragino Sans', 'Yu Gothic', 'Apple SD Gothic Neo', 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* Header */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: linear-gradient(180deg, var(--primary) 0%, #D6E9F1 100%);
+  border-bottom: 1px solid var(--border);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 700;
+}
+
+.brand-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(44, 62, 80, .12);
+  background: var(--surface);
+  object-fit: cover;
+}
+
+.brand-name {
+  font-size: 18px;
+  letter-spacing: .02em;
+}
+
+.lang-nav {
+  display: flex;
+  gap: 8px;
+}
+
+.lang-nav a {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .7);
+  color: var(--primary-dark);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background .15s ease;
+}
+
+.lang-nav a:hover {
+  background: var(--surface);
+}
+
+/* Main */
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 24px 72px;
+}
+
+.page h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+
+.page h2 {
+  font-size: 20px;
+  margin: 40px 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px dotted var(--secondary);
+  font-weight: 700;
+}
+
+.page h3 {
+  font-size: 16px;
+  margin: 24px 0 8px;
+  color: var(--primary-dark);
+  font-weight: 700;
+}
+
+.page p, .page li {
+  font-size: 15px;
+  color: var(--text);
+}
+
+.page ul, .page ol {
+  padding-left: 22px;
+}
+
+.page li {
+  margin-bottom: 4px;
+}
+
+.page strong { color: var(--text); }
+.page em { color: var(--text-soft); }
+
+.page a {
+  color: var(--primary-dark);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.page code {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-family: 'Cascadia Code', 'Consolas', monospace;
+  font-size: 13px;
+}
+
+.page hr {
+  border: none;
+  border-top: 1px dashed var(--border);
+  margin: 32px 0;
+}
+
+.page blockquote {
+  margin: 16px 0;
+  padding: 12px 16px;
+  background: rgba(184, 220, 232, .25);
+  border-left: 4px solid var(--primary);
+  border-radius: 8px;
+  color: var(--text-soft);
+}
+
+/* Lang index page (cards) */
+.lang-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.lang-cards a {
+  display: block;
+  padding: 24px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  text-decoration: none;
+  color: var(--text);
+  text-align: center;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.lang-cards a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(92, 138, 160, .15);
+}
+
+.lang-cards .flag {
+  font-size: 28px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.lang-cards .name {
+  font-weight: 700;
+  font-size: 15px;
+  display: block;
+}
+
+.lang-cards .sub {
+  display: block;
+  font-size: 12px;
+  color: var(--text-soft);
+  margin-top: 4px;
+}
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 24px;
+  text-align: center;
+  color: var(--text-soft);
+  font-size: 13px;
+  background: var(--surface);
+}
+
+.site-footer p {
+  margin: 4px 0;
+}
+
+.site-footer a {
+  color: var(--primary-dark);
+}
+
+/* 404 */
+.notfound {
+  text-align: center;
+  padding: 80px 24px;
+}
+
+.notfound .penchan {
+  font-size: 64px;
+  display: block;
+  margin-bottom: 16px;
+}
+
+/* Mobile */
+@media (max-width: 540px) {
+  .site-header { padding: 12px 16px; }
+  .brand-name { font-size: 16px; }
+  .page { padding: 32px 18px 56px; }
+  .page h1 { font-size: 24px; }
+  .page h2 { font-size: 18px; }
+}

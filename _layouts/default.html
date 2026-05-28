@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}" />
+  <link rel="icon" type="image/png" href="{{ '/assets/icon.png' | relative_url }}" />
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <img class="brand-icon" src="{{ '/assets/icon.png' | relative_url }}" alt="" />
+      <span class="brand-name">のうトレぺん</span>
+    </a>
+    <nav class="lang-nav" aria-label="Language">
+      <a href="{{ '/ja/privacy/' | relative_url }}">日本語</a>
+      <a href="{{ '/ko/privacy/' | relative_url }}">한국어</a>
+      <a href="{{ '/en/privacy/' | relative_url }}">English</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 {{ site.author }} — のうトレぺん (NouTore Pen)</p>
+    <p>
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+    </p>
+  </footer>
+</body>
+</html>

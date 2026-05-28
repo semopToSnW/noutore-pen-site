@@ -1,0 +1,30 @@
+title: のうトレぺん
+description: Brain training app with cute penguin mascot Penchan.
+author: seta
+email: semop92@gmail.com
+
+# GitHub Pages 빌드 설정
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+
+# 기본 언어 (head lang 속성용)
+lang: ja
+
+# 사용하지 않는 plugin / theme 비활성화
+theme: null
+
+# 빌드 제외
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .gitignore
+
+# Jekyll의 자동 layout 적용
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
